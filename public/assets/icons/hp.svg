@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 10h60M10 0v60M0 36h60M37 0v60" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#121018" stroke="#bd344d" stroke-width="2"/>
+  <path d="M32 52 C15 39 10 29 15 19 C20 9 31 14 32 23 C33 14 44 9 49 19 C54 29 49 39 32 52Z" fill="#f0eadf"/>
+
+</svg>

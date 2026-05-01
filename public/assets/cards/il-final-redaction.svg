@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="600" viewBox="0 0 420 600" role="img">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 10h60M10 0v60M0 36h60M37 0v60" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  
+    <rect width="420" height="600" rx="22" fill="#08070c"/>
+    <rect width="420" height="600" fill="url(#grain)" opacity=".8"/>
+    <rect x="24" y="24" width="372" height="552" rx="20" fill="none" stroke="#d5ba73" stroke-width="3" opacity=".62"/>
+    <path d="M44 390 C120 300, 170 448, 250 345 S340 225, 396 286 V576 H44Z" fill="#d5ba73" opacity=".16"/>
+    <circle cx="210" cy="230" r="88" fill="none" stroke="#f0eadf" stroke-opacity=".14" stroke-width="4"/>
+    <path d="M210 122 L248 252 H172Z" fill="#d5ba73" opacity=".5"/>
+    <path d="M92 96 H328 M92 504 H328" stroke="#f0eadf" stroke-opacity=".22"/>
+    <text x="210" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#f0eadf">il final redaction</text>
+    <text x="210" y="360" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#c8ccd2">CARD ART PLACEHOLDER</text>
+  
+</svg>

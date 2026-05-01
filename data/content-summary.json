@@ -1,0 +1,17 @@
+{
+  "title": "The Lacuna Vigil",
+  "canonicalContentFile": "src/data/gameData.ts",
+  "engineFile": "src/engine/gameEngine.ts",
+  "counts": {
+    "factions": 4,
+    "playableCharacters": 12,
+    "cards": 92,
+    "relics": 20,
+    "normalEnemies": 12,
+    "eliteEnemies": 4,
+    "bosses": 4,
+    "backgrounds": 6
+  },
+  "assetRoot": "public/assets",
+  "promptRoot": "prompts"
+}

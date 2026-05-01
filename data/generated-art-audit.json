@@ -1,0 +1,132 @@
+{
+  "game": "The Lacuna Vigil",
+  "auditDate": "2026-05-01",
+  "usableGameAssets": [
+    {
+      "path": "public/assets/backgrounds/bg-title-screen.png",
+      "assetType": "title screen background",
+      "assignedTo": "Title / start screen hero background",
+      "integration": "Referenced by src/styles.css for the app shell and title screen backgrounds.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-serin-vow.png",
+      "assetType": "character portrait",
+      "assignedTo": "Serin Vow, Vermilion Covenant",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-caldra-morrow.png",
+      "assetType": "character portrait",
+      "assignedTo": "Caldra Morrow, Vermilion Covenant",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-irix-thorne.png",
+      "assetType": "character portrait",
+      "assignedTo": "Irix Thorne, Vermilion Covenant",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-len-vale.png",
+      "assetType": "character portrait",
+      "assignedTo": "Len Vale, Ivory Ledger",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-orielle-scriptor.png",
+      "assetType": "character portrait",
+      "assignedTo": "Orielle Scriptor, Ivory Ledger",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-mael-voss.png",
+      "assetType": "character portrait",
+      "assignedTo": "Mael Voss, Ivory Ledger",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-ysra-bell.png",
+      "assetType": "character portrait",
+      "assignedTo": "Ysra Bell, Hollow Canticle",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-corven-lilt.png",
+      "assetType": "character portrait",
+      "assignedTo": "Corven Lilt, Hollow Canticle",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-ansel-wane.png",
+      "assetType": "character portrait",
+      "assignedTo": "Ansel Wane, Hollow Canticle",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-nara-vey.png",
+      "assetType": "character portrait",
+      "assignedTo": "Nara Vey, Umbral Prism",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-sil-lumen.png",
+      "assetType": "character portrait",
+      "assignedTo": "Sil Lumen, Umbral Prism",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/characters/char-eto-kade.png",
+      "assetType": "character portrait",
+      "assignedTo": "Eto Kade, Umbral Prism",
+      "integration": "Referenced by src/data/gameData.ts and rendered in party, loadout, and codex character views.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/cards/vc-open-vein.png",
+      "assetType": "card illustration",
+      "assignedTo": "Open Vein, Vermilion Covenant attack card",
+      "integration": "Listed in the upgraded card art set in src/data/gameData.ts and rendered by CardView as the card background.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/cards/il-margin-guard.png",
+      "assetType": "card illustration",
+      "assignedTo": "Margin Guard, Ivory Ledger defense card",
+      "integration": "Listed in the upgraded card art set in src/data/gameData.ts and rendered by CardView as the card background.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/cards/hc-hum-in-the-bone.png",
+      "assetType": "card illustration",
+      "assignedTo": "Hum in the Bone, Hollow Canticle skill card",
+      "integration": "Listed in the upgraded card art set in src/data/gameData.ts and rendered by CardView as the card background.",
+      "status": "usable"
+    },
+    {
+      "path": "public/assets/cards/up-sudden-refraction.png",
+      "assetType": "card illustration",
+      "assignedTo": "Sudden Refraction, Umbral Prism skill card",
+      "integration": "Listed in the upgraded card art set in src/data/gameData.ts and rendered by CardView as the card background.",
+      "status": "usable"
+    }
+  ],
+  "assetsNeedingAdaptation": [],
+  "nonUsableStandaloneArtwork": [],
+  "notes": [
+    "No generated image is retained only as loose mood art; every generated PNG has a concrete prototype path and target game entity.",
+    "Portraits are rendered inside existing 4:5 UI containers with object-fit: cover; all 12 playable character portraits now have production PNG assets.",
+    "Existing UI icons, card frames, relic icons, and utility SVGs remain unchanged."
+  ]
+}

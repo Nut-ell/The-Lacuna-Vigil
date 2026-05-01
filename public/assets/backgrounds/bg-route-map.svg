@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 10h60M10 0v60M0 36h60M37 0v60" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  
+  <rect width="1600" height="1000" fill="#08070c"/>
+  <rect width="1600" height="1000" fill="url(#grain)"/>
+  <path d="M0 660 C320 480, 544 860, 927.9999999999999 630 S1408 360, 1600 460 V1000 H0Z" fill="#89d9bd" opacity=".16"/>
+  <path d="M128 170 H1472 M128 830 H1472" stroke="#f0eadf" stroke-opacity=".2"/>
+  <rect x="88" y="70" width="1424" height="860" rx="18" fill="none" stroke="#89d9bd" stroke-opacity=".55" filter="url(#softShadow)"/>
+  <circle cx="800" cy="430" r="180" fill="none" stroke="#f0eadf" stroke-opacity=".13"/>
+  <path d="M800 210 L927.9999999999999 470 L672 470Z" fill="#89d9bd" opacity=".42"/>
+  <text x="800" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="80" fill="#f0eadf">Vigil Route</text>
+  <text x="800" y="610" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="35.199999999999996" fill="#c8ccd2" opacity=".82">branching domain chart</text>
+
+</svg>

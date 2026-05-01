@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 10h60M10 0v60M0 36h60M37 0v60" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    
+  </defs>
+  
+      <rect width="900" height="260" fill="none"/>
+      <path d="M70 62 H830 M70 198 H830" stroke="#f0eadf" stroke-opacity=".24"/>
+      <path d="M450 28 L488 130 L450 232 L412 130Z" fill="#bd344d" opacity=".32"/>
+      <text x="450" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="78" fill="#f0eadf">THE LACUNA VIGIL</text>
+      <text x="450" y="172" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" fill="#8fd7ff" opacity=".9">ASTERFALL ACADEMY FIELD ARCHIVE</text>
+    
+</svg>
